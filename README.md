@@ -8,8 +8,6 @@ Based in Atlanta.
 
 **[ollama-yield](https://github.com/preston-bernstein/ollama-yield)** — Stops a local LLM from holding the GPU when a game or Plex transcode starts. Pauses and resumes Ollama around them. Works on any GPU, including AMD.
 
-**[resale-inventory](https://github.com/preston-bernstein/resale-inventory)** — Local-first inventory dashboard for book and clothing resale. Next.js 15, React 19, TypeScript, and SQLite.
-
 **[ci-workflows](https://github.com/preston-bernstein/ci-workflows)** — Shared GitHub Actions workflows for every repo on this account. Replaced 36 hand-written CI files with pinned, reusable ones.
 
 **[vault-maintenance](https://github.com/preston-bernstein/vault-maintenance)** — Obsidian vault link checker and index maintainer. CLI, runs on a schedule.
