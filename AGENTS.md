@@ -5,7 +5,7 @@ This repo is a public GitHub profile README. It has no source code.
 
 ## Commands
 
-- The gates: `bash scripts/gates.sh run core shell gha writing layout repo-governance logging agent-safety supply-chain`. CI runs the same list. The first run downloads the bundle pinned in `.gates-pin`.
+- The gates: `bash scripts/gates.sh run core shell gha writing layout logging agent-safety supply-chain`. CI runs the same list. The first run downloads the bundle pinned in `.gates-pin`.
 - Set up once per clone: `git config core.hooksPath .githooks`. Never commit with `--no-verify`.
 
 ## Rules
